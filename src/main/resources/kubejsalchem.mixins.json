@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "xyz.lx3mir.kubejsalchem.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ElementItemMixin",
+    "ItemRegistryMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
