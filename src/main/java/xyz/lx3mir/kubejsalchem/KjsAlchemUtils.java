@@ -5,6 +5,7 @@ import com.smashingmods.chemlib.api.MetalType;
 import com.smashingmods.chemlib.common.items.ElementItem;
 import com.smashingmods.chemlib.registry.ItemRegistry;
 
+@SuppressWarnings("unused")
 public class KjsAlchemUtils {
 
     public static String parseColor(String color) {

@@ -31,7 +31,7 @@ public class CreativeTabSorter {
         if (event.getTabKey() == TabsRegistry.ELEMENT_TAB.getKey()) {
             // Atomic number, with each element ahead of its isotopes
             order = Comparator.comparingInt(CreativeTabSorter::atomicNumber)
-                    .thenComparing(stack -> "Isotopes".equals(ELEMENTS.get(stack.getItem())))
+                    .thenComparing(stack -> stack.getItem() instanceof ElementItem element && "Isotopes".equals(ELEMENTS.get(element)))
                     .thenComparing(BY_NAME);
         } else if (event.getTabKey() == TabsRegistry.COMPOUND_TAB.getKey()) {
             order = Comparator.<ItemStack, Boolean>comparing(stack -> stack.getItem() instanceof ChemicalItem)
